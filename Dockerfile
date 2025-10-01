@@ -5,7 +5,6 @@ ENV PORT=3001
 WORKDIR /app
 
 COPY package*.json ./
-COPY .env ./
 COPY .gitignore ./
 
 RUN npm install
